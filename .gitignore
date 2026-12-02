@@ -1,0 +1,35 @@
+# Unity caches and local editor state (adapted from the reference project).
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/TestResults/
+/.test-output/
+/MemoryCaptures/
+/Recordings/
+/ServerData/
+/.vs/
+/.idea/
+
+# Generated IDE files. Keep project-owned .vscode settings available for review.
+/*.csproj
+/*.sln
+/*.slnx
+/*.unityproj
+*.suo
+*.user
+*.userprefs
+*.DotSettings.user
+
+# OS noise and generated crash reports.
+.DS_Store
+Thumbs.db
+Desktop.ini
+/sysinfo.txt
+/mono_crash.*
+
+# Track Assets and their .meta files, ProjectSettings, manifest and packages-lock.
+# Do not blanket-ignore DLLs or vendor assets; they may be required dependencies.

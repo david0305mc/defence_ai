@@ -1,0 +1,7 @@
+{
+  "name": "DefenceAI.Tests.PlayMode",
+  "references": ["DefenceAI.Domain", "DefenceAI.Application", "DefenceAI.Bootstrap", "R3.Unity"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll", "R3.dll", "Microsoft.Bcl.TimeProvider.dll", "Microsoft.Bcl.AsyncInterfaces.dll"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

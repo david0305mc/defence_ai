@@ -1,0 +1,5 @@
+{
+  "name": "DefenceAI.Bootstrap.Editor",
+  "references": ["DefenceAI.Bootstrap"],
+  "includePlatforms": ["Editor"]
+}

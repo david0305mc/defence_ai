@@ -1,0 +1,6 @@
+{
+  "name": "DefenceAI.Application",
+  "rootNamespace": "DefenceAI.Application",
+  "references": ["DefenceAI.Domain"],
+  "noEngineReferences": true
+}

@@ -1,0 +1,5 @@
+{
+  "name": "DefenceAI.Bootstrap",
+  "rootNamespace": "DefenceAI.Bootstrap",
+  "references": ["DefenceAI.Domain", "DefenceAI.Application", "DefenceAI.Infrastructure", "UniTask"]
+}

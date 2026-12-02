@@ -1,0 +1,6 @@
+{
+  "name": "DefenceAI.Tests.EditMode",
+  "references": ["DefenceAI.Domain", "DefenceAI.Application", "DefenceAI.Infrastructure", "DefenceAI.Bootstrap", "David.DataManager"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

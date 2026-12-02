@@ -1,0 +1,37 @@
+{
+  "Version": "foundation-demo-v1",
+  "Grid": { "Width": 100, "Height": 100, "CellSize": 1.0, "OriginX": 0.0, "OriginZ": 0.0 },
+  "InitialTerritory": { "X": 0, "Z": 0, "Width": 10, "Height": 10 },
+  "InitialResources": { "Gold": 1000, "Wood": 1000, "Stone": 500 },
+  "HeadquartersId": "headquarters",
+  "HeadquartersX": 4,
+  "HeadquartersZ": 4,
+  "SaveTiming": { "QuietPeriodMs": 300, "MaxDelayMs": 2000, "RetryDelayMs": 3000 },
+  "Buildings": [
+    {
+      "Id": "headquarters", "Width": 2, "Height": 2, "IsHeadquarters": true, "BlocksMovement": true,
+      "Levels": [
+        { "Level": 1, "MaxHitPoints": 1000, "Cost": { "Gold": 0, "Wood": 0, "Stone": 0 }, "ConstructionDurationSec": 30 },
+        { "Level": 2, "MaxHitPoints": 2000, "Cost": { "Gold": 500, "Wood": 300, "Stone": 200 }, "ConstructionDurationSec": 60 }
+      ]
+    },
+    {
+      "Id": "wall", "Width": 1, "Height": 1, "IsHeadquarters": false, "BlocksMovement": true,
+      "Levels": [
+        { "Level": 1, "MaxHitPoints": 100, "Cost": { "Gold": 0, "Wood": 10, "Stone": 0 }, "ConstructionDurationSec": 0 }
+      ]
+    },
+    {
+      "Id": "archer_tower", "Width": 1, "Height": 2, "IsHeadquarters": false, "BlocksMovement": true,
+      "Levels": [
+        { "Level": 1, "MaxHitPoints": 150, "Cost": { "Gold": 50, "Wood": 30, "Stone": 0 }, "ConstructionDurationSec": 0 }
+      ]
+    },
+    {
+      "Id": "gold_mine", "Width": 2, "Height": 2, "IsHeadquarters": false, "BlocksMovement": true,
+      "Levels": [
+        { "Level": 1, "MaxHitPoints": 200, "Cost": { "Gold": 100, "Wood": 50, "Stone": 20 }, "ConstructionDurationSec": 30 }
+      ]
+    }
+  ]
+}
